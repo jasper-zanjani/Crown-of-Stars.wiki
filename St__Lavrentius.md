@@ -1,0 +1,1 @@
+St. Lavrentius died bringing the Circle of Unit to the Varrish tribes in the area of Lavas Holding, before the time of Emperor Taillefer. Image of St. Lavrentius on a burning wheel at the alter in Lavas Holding. Some of his bones are stored in an ivory reliquary in Lavas Church, just outside town.

@@ -1,0 +1,1 @@
+Kartiako, site of a village built upon ancient ruins. Liath had visited here.

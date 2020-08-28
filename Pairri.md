@@ -1,0 +1,1 @@
+Pairri is seat of the Salian kings. Liath passed through here.

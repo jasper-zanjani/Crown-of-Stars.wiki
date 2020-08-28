@@ -1,0 +1,1 @@
+Firseburg is the site of a monastery where Hugh is to be abbott.

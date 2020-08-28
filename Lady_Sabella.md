@@ -1,0 +1,2 @@
+Lady Sabella, daughter of the younger Arnulf and Queen Berengaria, led a rebellion in Varre against King Henry, her half-brother. She failed to become pregnant on her heir's progress, but after marrying she bore a child and began to pursue a claim to the throne. Wears a gold coronet on her head, a gold torque about her neck, a magnificent golden dress, and a sword. Resembles Lady of Battles. Her daughter Tallia.
+

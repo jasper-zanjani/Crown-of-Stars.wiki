@@ -1,0 +1,1 @@
+Gent, port city besieged and taken by the Eika under Bloodheart.

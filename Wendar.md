@@ -1,0 +1,1 @@
+Wendar, a kingdom to the east of Varre, made up of the duchies of Saony, Fesse, and Avaria

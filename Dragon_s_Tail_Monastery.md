@@ -1,0 +1,1 @@
+Dragon's Tail Monastery was a monastery close to Osna which was raided and destroyed by the Eika. Brother Gilles was a frater here.

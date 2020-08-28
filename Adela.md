@@ -1,0 +1,1 @@
+Adela, brother of Karl, is a woman member of the King's Dragons and formerly a member of the King's Lions.

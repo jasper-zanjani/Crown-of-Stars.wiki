@@ -1,0 +1,1 @@
+Lackling crippled simpleton sacrificed in a ritual in Lavas Holding

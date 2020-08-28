@@ -1,0 +1,1 @@
+Count Lavastine, lord of Lavas Holding, became a puppet to Lady Sabella after Lackling was sacrificed in a diabolical ritual in the Dariyan Ruins. His hounds are loyal only to him and Alain.

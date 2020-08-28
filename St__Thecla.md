@@ -1,0 +1,1 @@
+St. Thecla founder of the Church of Unities in Darre and the first and greatest disciple of the Blessed Daisan (KD 154), and St. Eusebe witnessed the Ekstatis and the final miracle of the Translatus (203)

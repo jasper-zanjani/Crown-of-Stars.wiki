@@ -1,0 +1,1 @@
+Qurtubah, capital of the Jinna Empire. Liath had resided near the Kalif's palace.
